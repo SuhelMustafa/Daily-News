@@ -1,0 +1,17 @@
+import { Link } from "react-router"
+
+function NewsDetailsCard({news}) {
+    
+  return (
+    <div className="space-y-5">
+        <img className="w-full h-87 object-cover" src={news.image_url} alt="" />
+      <h2 className="text-2xl font-semibold">{news.title}</h2>
+
+      <p>{news.details}</p>
+
+      <Link className="btn btn-secondary" to={`/category/${news.category_id}`}>Back to Category</Link>
+    </div>
+  )
+}
+
+export default NewsDetailsCard
