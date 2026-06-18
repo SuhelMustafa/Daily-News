@@ -1,5 +1,5 @@
 import { Suspense } from "react"
-import Categories from "../categories/Categories"
+import Categories from "../Categories/Categories"
 
 function LeftAside() {
   return (

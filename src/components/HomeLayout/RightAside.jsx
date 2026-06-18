@@ -1,4 +1,4 @@
-import SocialLogin from "../socialLogin/socialLogin"
+import SocialLogin from "../SocialLogin/SocialLogin"
 import FindUs from "./FindUs"
 import Qzone from "./Qzone"
 
